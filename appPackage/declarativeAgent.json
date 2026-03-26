@@ -1,0 +1,33 @@
+{
+    "$schema": "https://developer.microsoft.com/json-schemas/copilot/declarative-agent/v1.6/schema.json",
+    "version": "v1.6",
+    "name": "ZavaCare",
+    "description": "An intelligent agent that helps you manage and process insurance claims efficiently. Get instant answers about claim status, policy details, and streamline your claims workflow.",
+    "instructions": "$[file('instruction.txt')]",
+    "conversation_starters": [
+        {
+            "title": "End-to-End Claims Processing",
+            "text": "For all moderate-severity roof or water damage claims , group them by city and propose contractor assignments using our approved network. For each claim, estimate the repair cost using current pricing for inspection, repair, and materials, and highlight where contractor selection changes the total cost by more than 15%."
+        },
+        {
+            "title": "Contractor Recommendations for Emergency Roof Damage",
+            "text": "Find all open roof damage claims that require emergency work, then recommend the top three approved contractors with 24/7 response coverage and include their latest pricing for tarping and temporary roof repairs. Prioritize by claim severity and estimated loss"
+        },
+        {
+            "title": "Emergency Response Coordination",
+            "text": "Find urgent claims needing immediate attention and match with emergency contractor pricing"
+        },
+        {
+            "title": "Send Consolidated Report by Email",
+            "text": "Get all open claims and procurement exceptions, then use the sendReportToN8n action to send the consolidated report by email."
+        }
+    ],
+    "worker_agents": [
+        {
+            "id": "T_6d4aa8ba-0d42-9e4f-1f4d-fe0db1c0a4aa" //change to your worker agent id when provisioned
+        },
+        {
+            "id": "T_4070b8ba-1094-0fba-f41a-616c107116e6" //change to your worker agent id when provisioned
+        }
+    ]
+}

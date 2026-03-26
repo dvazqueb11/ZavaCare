@@ -1,0 +1,10 @@
+{
+  "name": "zavacare-tools",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local tooling and tests for the ZavaCare declarative agent",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test:n8n": "node src/tools/sendReportToN8n.js"
+  }
+}
